@@ -1,1 +1,17 @@
-# SCS1216-
+# SCS1216-Group2-Mpilo Hospital
+Group members:
+Gamuchirai Shava	N02645474W,
+Peter Mhondiwa	N02642757J,
+Msizi Graduate Dube	N02646736M,
+Bradley Gondodyai	N02648522R,
+Leslie Cheure	N02642514Q,
+Trevor Makumbe	N02641628F,
+O’Brien Chikuvadze	N02641390F,
+Steve Bhera	N02644186T,
+Anotida Carlos Chemhere	N02644698P,
+Takudzwa Mutakwa	N02643522M,
+Tadiwanashe Nzveda	N02646258B,
+Ian Gumbo	N02641924C,
+Takudzwa Banganwa	N02640662Q,
+Tadiwa M Magure	N02643907L,
+Butholethu Braneal Mudavanhu	N02641209Y,
